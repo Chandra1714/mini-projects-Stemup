@@ -1,0 +1,209 @@
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.4s, color 0.4s;
+}
+
+.light-theme {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  color: #222;
+}
+
+.dark-theme {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: #eee;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  padding: 1em;
+  text-align: center;
+  border-bottom: 4px solid #fff;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1em;
+}
+
+.logo {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.cart {
+  background: #fff;
+  color: #000;
+  padding: 8px 14px;
+  border-radius: 25px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.2);
+  font-weight: bold;
+}
+
+.dark-theme .cart {
+  background: #333;
+  color: #00ffc3;
+  border: 1px solid #00ffc3;
+}
+
+/* Navigation */
+nav {
+  background-color: #24252a;
+  padding: 0.7em;
+  text-align: center;
+  border-bottom: 3px solid #ff4b2b;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 1em;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #00ffc3;
+}
+
+/* Filters */
+.filters {
+  text-align: center;
+  margin: 1.5em 0;
+  padding: 1em;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-top: 2px dashed #aaa;
+  border-bottom: 2px dashed #aaa;
+}
+
+.dark-theme .filters {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.filters button {
+  margin: 6px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.filters button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #4a00e0, #8e2de2);
+}
+
+/* Menu Section */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5em;
+  padding: 2em;
+}
+
+/* Card & Image Hover */
+.food-card {
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  width: 240px;
+  text-align: center;
+  padding: 1em;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.dark-theme .food-card {
+  background: #2c2c2c;
+  color: #eee;
+  border-color: #00ffc3;
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.hover-text {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  padding: 10px;
+  font-size: 0.9em;
+  opacity: 0;
+  transition: 0.4s ease-in-out;
+}
+
+.image-container:hover .hover-text {
+  opacity: 1;
+}
+
+.food-card h3 {
+  margin: 10px 0 5px;
+}
+
+.food-card p {
+  font-size: 0.9em;
+}
+
+.food-card span {
+  font-weight: bold;
+  color: #e67e22;
+}
+
+.food-card button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.food-card button:hover {
+  background: #1e8449;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1em;
+  background: #2f3640;
+  color: white;
+  font-size: 0.9em;
+  border-top: 4px solid #ff4b2b;
+}
